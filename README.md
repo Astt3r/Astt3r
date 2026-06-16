@@ -42,4 +42,4 @@ I am an Informatic Engineer specialized in the full web development lifecycle—
 
 ##  Connect with me!:
 * **Portfolio:** [astt3r.github.io](https://astt3r.github.io)
-* **LinkedIn:** [linkedin.com/in/alejandro-robles-927999262](https://linkedin.com/in/alejandro-robles-927999262)
+* **LinkedIn:** https://www.linkedin.com/in/alejandro-robles-9279992b2/
